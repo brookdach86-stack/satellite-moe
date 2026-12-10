@@ -10,6 +10,8 @@
 | 峰值算力 | 50 TOPS (INT8) |
 | 候选带宽 | 50 / 100 / 200 GB/s |
 
+![roofline](./roofline/roofline.png)
+
 ## 模块
 
 | 模块 | 状态 | 说明 |
