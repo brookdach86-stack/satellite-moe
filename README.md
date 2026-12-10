@@ -10,7 +10,7 @@
 | 峰值算力 | 50 TOPS (INT8) |
 | 候选带宽 | 50 / 100 / 200 GB/s |
 
-![roofline](./roofline/roofline.png)
+![roofline](https://ghfast.top/https://raw.githubusercontent.com/brookdach86-stack/satellite-moe/main/roofline/roofline.png)
 
 ## 模块
 
